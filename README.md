@@ -1,4 +1,5 @@
 ## Hi there 👋
+**I'm Muhammad, a frontend developer building applications using Nextjs, Tailwind, Prsima
 
 <!--
 **Ajayi1428Muhammad/Ajayi1428Muhammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
